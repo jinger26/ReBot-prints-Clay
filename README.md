@@ -98,6 +98,10 @@ motorbridge-cli scan --vendor robstride --channel can0 --start-id 1 --end-id 7 -
 
 Then zero-calibrate and write default parameters in [MotorBridge Studio](https://motorbridge.github.io/motorbridge-studio/) — see [docs/02-software.md](docs/02-software.md).
 
+## Bill of Materials (BOM)
+
+[Preliminary BOM](https://github.com/kimducharme/ReBot-prints-Clay/blob/main/BOM-ReBot-Prints-Clay-2026-11-27.xlsx) - 27 Nov 2026
+
 ## Upstream resources
 
 - Seeed wiki — [Getting started](https://wiki.seeedstudio.com/rebot_b601_rs_getting_started/) · [LeRobot](https://wiki.seeedstudio.com/rebot_arm_b601_rs_lerobot/) · [ROS 2](https://wiki.seeedstudio.com/rebot_arm_b601_rs_ros2_integration/) · [SenseCraft Robotics](https://wiki.seeedstudio.com/sensecraft_robotics_rebot_arm_102_b601_rs/)
