@@ -116,7 +116,7 @@ About **$333** for the current design, on top of the arm itself. Watch out for N
 
 Built by a Fabricademy 2027 team:
 
-- Jinger Zeng — [@jinger26](https://github.com/jinger26)
+- [Jinger Zeng](https://class.textile-academy.org/2027/jinger-zeng/)
 - [Myles Lack-Zell](https://class.textile-academy.org/2027/myles-zell/)
 - [Prapawit Intun Pam](https://gitlab.fabcloud.org/academany/fabricademy/2027/students/prapawit-pam)
 - [Kim Ducharme](https://class.textile-academy.org/2026/kim-ducharme/)
