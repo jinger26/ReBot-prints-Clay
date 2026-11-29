@@ -10,7 +10,7 @@ Work in progress: turning the reBot B601-RS into a clay/paste 3D printer with an
 |---|---|---|
 | **2026-11-24, ~16:20–17:01 EST** | ✅ **First extrusion** at Fab Hub Kendall, Cambridge, MA: mashed potato fed by compressed air, auger turned by motor 7 (`--spin`), arm still. See [05 · Mashed potato test](05-mashed-potato-test.md). | <img src="../images/mashpotato-test/PXL_20261124_215111917.jpg" width="220"> |
 | **2026-11-24, 16:18 EST** | Arm connected to a Mac and calibrated, teleop working. Motor 7 (auger drive) tested from [`software/motor7_test.py`](../software/motor7_test.py): 90°, 360°, and a continuous 30 s spin at 7.5 RPM. Ready for auger spin tests. | — |
-| **2026-11-24** | Myles's design: CLAB main body with modified flange + flange coupler for the auger. This is the extruder used for the first extrusion. See [current design](#current-design-clab-body-with-flange--auger-coupler-myles). | <img src="../images/clab-extruder-flange/coupler-preview.png" width="220"> |
+| **2026-11-24** | Myles's design: CLAB main body with modified flange + flange coupler for the auger, SLS printed at Fab Hub Kendall. This is the extruder used for the first extrusion. See [current design](#current-design-clab-body-with-flange--auger-coupler-myles). | <img src="../images/clab-extruder-flange/coupler-preview.png" width="220"> |
 | **2026-11-24, 13:55 EST** | Printed clay extruder body (side feed inlet + nozzle) mounted on the wrist of ARM3. Not yet tested with clay. | <img src="../images/status/arm-status-2026-11-24-1355.jpg" width="220"> |
 
 ## Concept
@@ -36,7 +36,7 @@ Reference designs we started from (not redistributed here — see original sourc
 
 ## Current design: CLAB body with flange + auger coupler (Myles)
 
-> **Status: current design**, by Myles Lack-Zell, 2026-11-24. Used for the [mashed potato test](05-mashed-potato-test.md).
+> **Status: current design**, by Myles Lack-Zell, 2026-11-24, SLS printed at Fab Hub Kendall. Used for the [mashed potato test](05-mashed-potato-test.md).
 
 - **Main body, modified flange:** the CLAB modular paste extruder main body with a modified top flange. Keeps the side feed inlet and nozzle outlet.
 - **Flange coupler:** connects motor 7 to the auger. Ø35 mm flange with 6 × Ø3 mm holes, Ø12 mm bore for the auger shaft, Ø4 mm cross-pin hole.

@@ -2,7 +2,7 @@
 
 **Date:** 2026-11-24, about 16:20–17:01 EST  
 **Location:** Fab Hub Kendall, Cambridge, MA  
-**Result:** ✅ **Extrusion works.** Material went in through the hose, the auger (driven by motor 7) carried it through the printed extruder, and it came out of the nozzle.
+**Result:** ✅ **Extrusion works.** Material went in through the hose, the auger (driven by motor 7) carried it through the SLS-printed extruder, and it came out of the nozzle.
 
 > 🎥 **Video:** [Watch the mashed potato extrusion test on YouTube](https://youtu.be/5tuex_aNPKw)
 
@@ -27,7 +27,7 @@ Before using real clay, we tested with **instant mashed potato** as a stand-in. 
 | Auger drive | **Motor 7** (RobStride RS-00, the arm's gripper motor) |
 | Control | [`software/motor7_test.py`](../software/motor7_test.py) with `--spin` (continuous turning in velocity mode; default 7.5 RPM) |
 | Arm | Stayed **still**. Only the auger turned. No arm motion yet. |
-| Extruder | Myles's design (2026-11-24): CLAB paste extruder main body with modified flange + flange coupler to the auger, printed, on the reBot B601-RS wrist. Files: [`hardware/clab-extruder-flange/`](../hardware/clab-extruder-flange/) |
+| Extruder | Myles's design (2026-11-24): CLAB paste extruder main body with modified flange + flange coupler to the auger, **SLS printed by Myles at Fab Hub Kendall**, on the reBot B601-RS wrist. Files: [`hardware/clab-extruder-flange/`](../hardware/clab-extruder-flange/) |
 
 Command used (from the [software](../software/) folder):
 

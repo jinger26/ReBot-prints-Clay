@@ -80,7 +80,7 @@ The air and paste fittings mix three thread standards that look alike but don't 
 
 | Component | Supplier | Qty | Price paid | Status | Notes |
 |---|---|---|---|---|---|
-| Extruder kit parts, printed in PLA | In-house | 1 | $0.00 | In-house |  |
+| Extruder parts, printed in-house (SLS for the first test, PLA for fit tests) | In-house | 1 | $0.00 | In-house | Main body + flange coupler: SLS printed by Myles at Fab Hub Kendall for the first extrusion test. See [hardware/clab-extruder-flange](../clab-extruder-flange/). |
 | PLA filament | In-house | — | — | In-house |  |
 
 ### Hardware
