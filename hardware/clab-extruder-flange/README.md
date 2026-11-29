@@ -1,6 +1,6 @@
 # CLAB paste extruder: flange mount + auger coupler
 
-**Designed by Myles Lack-Zell**, 2026-11-23 (STL) / 2026-11-25 (STEP). Status: current design.
+**Designed by Myles Lack-Zell**, 2026-11-24. Status: current design, **used for the [first mashed-potato extrusion](../../docs/05-mashed-potato-test.md)** on 2026-11-24.
 
 Two parts that adapt the CLAB modular paste extruder to the reBot B601-RS, so that the arm's own **motor 7** (RobStride RS-00) turns the auger.
 
@@ -29,7 +29,7 @@ The STL and STEP of each part were checked against each other: same dimensions a
 
 ## Printing and assembly
 
-- Print the parts in PLA for fit tests first.
+- Print the parts in PLA for fit tests first. The PLA prints worked for the mashed-potato test.
 - The 6 holes in the coupler are Ø3.0 mm. Check whether you want them as M3 clearance holes (open up to Ø3.2–3.4 mm) or as holes to tap or self-tap into.
 - The 12 mm bore fits a 12 mm auger shaft. Drill the Ø4 mm cross hole through the shaft too and use a pin to carry the torque.
 - These parts are not load-rated. Check them for cracks after each run.

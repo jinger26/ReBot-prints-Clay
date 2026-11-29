@@ -27,7 +27,7 @@ Before using real clay, we tested with **instant mashed potato** as a stand-in. 
 | Auger drive | **Motor 7** (RobStride RS-00, the arm's gripper motor) |
 | Control | [`software/motor7_test.py`](../software/motor7_test.py) with `--spin` (continuous turning in velocity mode; default 7.5 RPM) |
 | Arm | Stayed **still**. Only the auger turned. No arm motion yet. |
-| Extruder | Printed extruder body with side feed inlet and nozzle, on the reBot B601-RS wrist |
+| Extruder | Myles's design (2026-11-24): CLAB paste extruder main body with modified flange + flange coupler to the auger, printed, on the reBot B601-RS wrist. Files: [`hardware/clab-extruder-flange/`](../hardware/clab-extruder-flange/) |
 
 Command used (from the [software](../software/) folder):
 
