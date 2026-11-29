@@ -65,7 +65,7 @@ Scripts and how to run them: [software/](software/). Full status log: [docs/03-c
 | [docs/05-mashed-potato-test.md](docs/05-mashed-potato-test.md) | First extrusion test with mashed potato: setup, steps, results |
 | [software/](software/) | Python scripts: motor 7 test, home, circle path test |
 | [hardware/bom/](hardware/bom/) | Bill of materials for the extruder (Markdown, .xlsx, .csv) |
-| [hardware/](hardware/) | Printable files we designed (auger couplers), Seeed CAD |
+| [hardware/](hardware/) | Printable files: **[CLAB extruder flange + auger coupler](hardware/clab-extruder-flange/)** (current design, STL + STEP), early couplers, Seeed CAD |
 | [images/](images/) | Build photos |
 
 ## At a glance

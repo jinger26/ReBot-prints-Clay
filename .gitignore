@@ -3,3 +3,6 @@
 *.zip
 __pycache__/
 *_plan.png
+
+# Zipped CAD files are published on purpose
+!hardware/**/*.step.zip

@@ -8,6 +8,7 @@ Work in progress: turning the reBot B601-RS into a clay/paste 3D printer with an
 
 | Date / time | Status | Photo |
 |---|---|---|
+| **2026-11-28** | Myles's updated design added: CLAB main body with modified flange + flange coupler for the auger (STL + STEP). See [current design](#current-design-clab-body-with-flange--auger-coupler-myles). | <img src="../images/clab-extruder-flange/coupler-preview.png" width="220"> |
 | **2026-11-24, ~16:20–17:01 EST** | ✅ **First extrusion** at Fab Hub Kendall, Cambridge, MA: mashed potato fed by compressed air, auger turned by motor 7 (`--spin`), arm still. See [05 · Mashed potato test](05-mashed-potato-test.md). | <img src="../images/mashpotato-test/PXL_20261124_215111917.jpg" width="220"> |
 | **2026-11-24, 16:18 EST** | Arm connected to a Mac and calibrated, teleop working. Motor 7 (auger drive) tested from [`software/motor7_test.py`](../software/motor7_test.py): 90°, 360°, and a continuous 30 s spin at 7.5 RPM. Ready for auger spin tests. | — |
 | **2026-11-24, 13:55 EST** | Printed clay extruder body (side feed inlet + nozzle) mounted on the wrist of ARM3. Not yet tested with clay. | <img src="../images/status/arm-status-2026-11-24-1355.jpg" width="220"> |
@@ -32,6 +33,20 @@ Reference designs we started from (not redistributed here — see original sourc
 
 - A modular paste-printing extruder (adaptor, main body, motor mounts, paste screw, 4 mm nozzle).
 - A NEMA 17 clay extruder (housing, auger, nut, motor and fan mounts).
+
+## Current design: CLAB body with flange + auger coupler (Myles)
+
+> **Status: current design**, by Myles Lack-Zell (STEP files 2026-11-25).
+
+- **Main body, modified flange:** the CLAB modular paste extruder main body with a modified top flange. Keeps the side feed inlet and nozzle outlet.
+- **Flange coupler:** connects motor 7 to the auger. Ø35 mm flange with 6 × Ø3 mm holes, Ø12 mm bore for the auger shaft, Ø4 mm cross-pin hole.
+
+STL + STEP and details: [`hardware/clab-extruder-flange/`](../hardware/clab-extruder-flange/).
+
+<p>
+<img src="../images/clab-extruder-flange/mainbody-preview.png" width="49%">
+<img src="../images/clab-extruder-flange/coupler-preview.png" width="49%">
+</p>
 
 ## Auger ↔ motor coupler
 
