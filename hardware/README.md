@@ -2,6 +2,7 @@
 
 | Folder | Contents | Units |
 |---|---|---|
+| [`bom/`](bom/) | Bill of materials for the paste/clay extruder: suppliers, prices, status | — |
 | `rebot-b601-rs-cad/` | Seeed's reBot B601-RS assembly STEP (unmodified, CERN-OHL-W-2.0) | mm |
 | `auger-coupler/` | **Jinger v0 — not used.** Early printed couplers between the 16-tooth motor spline and the auger (reference only) | mm |
 

@@ -64,7 +64,8 @@ Scripts and how to run them: [software/](software/). Full status log: [docs/03-c
 | [docs/04-troubleshooting.md](docs/04-troubleshooting.md) | Common problems and fixes |
 | [docs/05-mashed-potato-test.md](docs/05-mashed-potato-test.md) | First extrusion test with mashed potato: setup, steps, results |
 | [software/](software/) | Python scripts: motor 7 test, home, circle path test |
-| [hardware/](hardware/) | Printable files we designed (auger couplers) |
+| [hardware/bom/](hardware/bom/) | Bill of materials for the extruder (Markdown, .xlsx, .csv) |
+| [hardware/](hardware/) | Printable files we designed (auger couplers), Seeed CAD |
 | [images/](images/) | Build photos |
 
 ## At a glance
@@ -100,7 +101,9 @@ Then zero-calibrate and write default parameters in [MotorBridge Studio](https:/
 
 ## Bill of Materials (BOM)
 
-[Preliminary BOM](https://github.com/kimducharme/ReBot-prints-Clay/blob/main/BOM-ReBot-Prints-Clay-2026-11-27.xlsx) - 27 Nov 2026
+**[Preliminary BOM for the paste/clay extruder](hardware/bom/)**, 2026-11-27, compiled by Kim Ducharme: air circuit, paste circuit, auger, fasteners and clay, with suppliers, prices and status. Also as [.xlsx](hardware/bom/BOM-ReBot-Prints-Clay.xlsx) and [.csv](hardware/bom/BOM.csv).
+
+About **$333** for the current design, on top of the arm itself. Watch out for NPT vs BSP threads: see the [thread notes](hardware/bom/README.md#thread-types-important).
 
 ## Upstream resources
 

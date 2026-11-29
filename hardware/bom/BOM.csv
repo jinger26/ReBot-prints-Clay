@@ -1,0 +1,35 @@
+Group,Component,Supplier,Link,Qty per kit,Price paid (USD),Status,Notes
+Air circuit,"Air compressor, oil-free (Bostitch CAP1512)",Amazon US,https://www.amazon.com/dp/B004285RLS,1,,Fab Hub Kendall stock,"Used the Fab Hub Kendall compressor, so no cost."
+Air circuit,"1/8"" BSP (G1/8) female x 6 mm push-to-connect, pack of 10 (Beduan)",Amazon US,https://www.amazon.com/dp/B07MKJVGGZ,1,13.99,Bought,"The threaded fitting on the compressor side. Do NOT use 1/8"" NPT: 28 vs 27 TPI, it will leak."
+Air circuit,6 mm push-to-connect ball valve (manual air on/off),Amazon US,https://www.amazon.com/dp/B0D28GG76S,1,13.0,Bought,Quantity per kit to confirm.
+Air circuit,"1/4"" BSP (G1/4) female x 6 mm push-to-connect, pack of 10 (Beduan)",Amazon US,https://www.amazon.com/dp/B07MNRW14Q,,,Bought,Price and quantity per kit to confirm.
+Air circuit,"PU tube 6 mm OD / 4 mm ID, 10 m",Amazon US,https://www.amazon.com/dp/B0FK24QPM9,1,12.0,Bought,One 10 m roll is enough for a kit.
+Air circuit,Pneumatic tubing (TAILONZ),Amazon US,https://www.amazon.com/dp/B08GCFBN9S,,15.0,Extra (duplicate),"Extra tubing, also bought. Not needed if you have the 6/4 mm roll above."
+Air circuit,"PU tube 6 mm x 4 mm, clear, 10 m (Quickun)",Amazon US,https://www.amazon.com/dp/B07WHJ93M6,,12.0,Extra (duplicate),"Extra tubing, also bought. Same size as the roll above."
+Air circuit,"6 mm push-to-connect straight union, pack of 20",Amazon US,https://www.amazon.com/dp/B0G3F9S4S1,1,7.49,Bought,
+Air circuit,"1/4"" NPT male x 6 mm push-to-connect (PC6-02), pack of 6",Amazon US,https://www.amazon.com/dp/B0G1CCXKL3,1,3.99,Bought,"CHECK the cartridge cap first: this assumes a FEMALE 1/4"" NPT port. If the cap is male, use a 1/4"" NPT female x 6 mm push fitting instead (CEKER B0BBV2JSQP, $9.99)."
+Paste circuit,"300 cc syringe barrel with 1/4"" NPT outlet (AD300XL class)",Amazon US,https://a.co/d/0a08jC3d,2,41.0,Bought,A pressure-tight outlet is the point: air cap rated 100 psi. Luer barrels leak under pressure.
+Paste circuit,"3/8"" BSPT male x 1/4"" NPT female brass reducer, pack of 2 (uxcell)",Amazon US,https://www.amazon.com/dp/B08XXS81H9,2,9.55,Bought,"Price includes 6.25% sales tax. BSPT is tapered, not BSPP/G (straight). We think the printed threads it goes into are tapered, but this isn't confirmed."
+Paste circuit,"Female Luer lock connector with 5/32"" hose barb, pack of 10",Amazon US,https://www.amazon.com/dp/B08GQF5KRZ,10,8.6,On order,Price includes sales tax. Connects the syringe's Luer lock to the 6/4 mm tubing via the barb. Not yet known if the barb holds pressure (no push-to-connect to Luer adapter found). Arriving about Dec 3.
+Paste circuit,"3/8"" BSPP (G) male to 1/4"" NPT female thread adapter, carbon steel",ThreadToolSupply,https://www.threadtoolsupply.com/38-BSPP-to-14-NPT-steel-thread-adapter.html,9,56.84,Bought,"$40.50 + $16.34 shipping (USPS Priority, cheapest rate)."
+Paste circuit,"Dispensing adapter, 300 cc wide port, 3-piece kit",Amazon US,https://www.amazon.com/dp/B0HS3K1XF5,1,38.23,Not ordered yet,Can arrive by Dec 21.
+Paste circuit,300 cc pneumatic dispenser syringe barrel set with quick fitting,AliExpress,https://www.aliexpress.us/item/3256808933054541.html,1,,To confirm,"$42.99. May replace the current dispenser later; order status to confirm, so not counted in the totals."
+Auger,"Auger screw, stainless steel",AliExpress,https://www.aliexpress.us/item/2251832781660025.html,1,14.23,On order,Arriving the first week of December.
+Auger,"Auger screw, 17-4PH stainless steel, binder jetting","JLC3DP, or a ready-made feed screw from dosieren.de",https://jlc3dp.com/,1,,Not bought,We printed the auger in SLS instead. Ready-made option: https://dosieren.de/en/products/consumables/disposable-feed-screw/
+Printed parts,"Extruder kit parts, printed in PLA",In-house,,1,0.0,In-house,
+Printed parts,PLA filament,In-house,,,,In-house,
+Hardware,M3 brass heat-set inserts,Amazon US,https://www.amazon.com/dp/B0CS6VZYL8,6,8.99,Bought,Pack size to confirm on the listing.
+Hardware,"M3 x 30 mm socket head cap screw, 304 SS, pack of 50",Amazon US,https://www.amazon.com/dp/B0GCSTMJ74,2,7.99,Bought,
+Hardware,"M3 x 20 mm socket head cap screw, 304 SS, pack of 50",Amazon US,https://www.amazon.com/dp/B0GCSPZW9J,8,6.99,Bought,
+Hardware,"M3 x 8 mm socket head cap screw, 304 SS, pack of 50",Amazon US,https://www.amazon.com/dp/B0GCSKJWNF,8,6.69,Bought,
+Consumable,"Gorilla 2-part epoxy, 0.85 oz syringes, pack of 2",Amazon US,https://www.amazon.com/dp/B001Z3C3AG,1,8.99,Bought,
+Consumable,"Sio-2 Toffee Caramel stoneware clay, 0.2 mm grog, 27.6 lb",Blick,,1,49.61,Bought,$35.44 + $11.95 shipping + $2.22 tax.
+Consumable,"Natural clay, terra cotta, 10 lb (Craft Smart)",Michaels,https://www.michaels.com/product/10lb-natural-clay-by-craft-smart-10408982,1,12.26,Bought,Price includes sales tax.
+Consumable,"DAS modeling clay, terra cotta, 2.2 lb",Michaels,https://www.michaels.com/product/das-modeling-clay-10130210,1,12.63,Bought,Price includes sales tax.
+Old stepper plan,"NEMA 17 + 5:1 planetary gearbox, 17HS19-1684S-PG5",StepperOnline (US warehouse),https://www.omc-stepperonline.com/nema-17-stepper-motor-bipolar-l-48mm-w-gear-ratio-5-1-planetary-gearbox-17hs19-1684s-pg5,1,,Not used (old stepper plan),From Fab Hub Kendall stock. The auger is now driven by the arm's motor 7.
+Old stepper plan,"Flexible shaft coupling 8 mm to 12 mm, pack of 2",Amazon US,https://www.amazon.com/dp/B08XV4YGCN,1,12.99,Not used (old stepper plan),Stepper shaft to auger.
+Old stepper plan,"Flexible coupling 8 mm to 12 mm, aluminium, pack of 2 (MECCANIXITY)",Amazon US,https://www.amazon.com/dp/B0GFC9TGWL,1,15.45,Not used (old stepper plan),"Second coupling option, also bought."
+Old stepper plan,"JST-XH 2.54 mm extension leads, 2-5 pin, 200 mm, 20 pcs",Amazon US,https://www.amazon.com/dp/B0D6KSMK1Q,1,9.97,Not used (old stepper plan),Stepper / harness extender.
+Old stepper plan,JST-XH 2-pin female connector with wires (Pololu #1164),Amazon US,https://www.amazon.com/dp/B0D3LXP611,1,1.15,Not used (old stepper plan),
+Old stepper plan,JST-XH female connector extender,Amazon US,https://www.amazon.com/dp/B0D1XHJ2C8,1,9.99,Not used (old stepper plan),
+Old stepper plan,"10 MOhm 1/2 W resistors, 1%, pack of 100",Amazon US,https://www.amazon.com/dp/B0BDKVNS9Z,1,6.99,Not used (old stepper plan),Fake temperature input for the stepper controller board.
